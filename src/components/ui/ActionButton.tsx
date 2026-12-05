@@ -29,13 +29,13 @@ export function ActionButton({
   className = "",
   type = "button",
 }: ActionButtonProps) {
-  const baseClasses = `inline-flex h-13 items-center justify-center gap-3 rounded-[28px] px-5.5 body-base font-medium transition-colors cursor-pointer ${VARIANT_CLASSES[variant]} ${className}`;
+  const baseClasses = `group inline-flex h-13 items-center justify-center gap-3 rounded-[28px] px-5.5 body-base font-medium transition-all duration-200 ease-out active:scale-[0.98] cursor-pointer ${VARIANT_CLASSES[variant]} ${className}`;
 
   if (href) {
     return (
       <a href={href} onClick={onClick} className={baseClasses}>
         <span>{children}</span>
-        <ArrowRightIcon />
+        <ArrowRightIcon className="size-4.5 transition-transform duration-200 group-hover:translate-x-0.5" />
       </a>
     );
   }
@@ -43,7 +43,7 @@ export function ActionButton({
   return (
     <button type={type} onClick={onClick} className={baseClasses}>
       <span>{children}</span>
-      <ArrowRightIcon />
+      <ArrowRightIcon className="size-4.5 transition-transform duration-200 group-hover:translate-x-0.5" />
     </button>
   );
 }

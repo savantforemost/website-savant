@@ -89,14 +89,14 @@ export function GetAppModalProvider({ children }: { children: ReactNode }) {
       {children}
       {isOpen ? (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-ink-deep/65 px-5 backdrop-blur-xs"
+          className="animate-backdrop-in fixed inset-0 z-50 flex items-center justify-center bg-ink-deep/65 px-5 backdrop-blur-xs"
           onClick={closeModal}
           role="dialog"
           aria-modal="true"
           aria-labelledby="get-app-modal-title"
         >
           <div
-            className="relative w-full max-w-md rounded-3xl bg-white p-7 shadow-2xl"
+            className="animate-modal-in relative w-full max-w-md rounded-3xl bg-white p-7 shadow-2xl"
             onClick={(event) => event.stopPropagation()}
           >
             <button
