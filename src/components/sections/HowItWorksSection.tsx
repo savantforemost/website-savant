@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { DeviceMockupPlaceholder } from "@/components/ui/MediaPlaceholder";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { HOW_IT_WORKS_BENEFITS } from "@/data/landing";
 
@@ -15,11 +14,13 @@ export function HowItWorksSection() {
 
         {/* Feature / describe the job */}
         <div className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-3xl bg-surface px-6 pt-8 md:px-13 md:pt-0 lg:h-107.5 lg:grid-cols-[440fr_550fr] lg:gap-14">
-          <div className="order-2 flex justify-center self-end pt-2 lg:order-1 lg:pt-6">
-            <DeviceMockupPlaceholder
-              screenName="REQ-01 / What needs doing?"
-              caption="Service request flow screen slot"
-              className="h-92 w-60 rounded-b-none border-b-0 md:h-100 md:w-64.5"
+          <div className="order-2 flex justify-center self-end lg:order-1">
+            <Image
+              src="/images/devices/req-what-needs-doing.png"
+              width={258}
+              height={520}
+              alt="Savant service request screen showing how to describe a job"
+              className="h-auto w-56 translate-y-12 md:w-64.5 md:translate-y-26"
             />
           </div>
 
@@ -63,11 +64,13 @@ export function HowItWorksSection() {
                 See the price and worker details side by side.
               </p>
             </div>
-            <div className="flex justify-center pt-2">
-              <DeviceMockupPlaceholder
-                screenName="OFF / Compare offers"
-                caption="Side-by-side offers slot"
-                className="h-60 w-54 rounded-b-none border-b-0 md:w-56.5"
+            <div className="flex justify-center pt-1">
+              <Image
+                src="/images/devices/compare-offers.png"
+                width={226}
+                height={456}
+                alt="Compare offers screen in Savant app"
+                className="h-auto w-52 md:w-56.5"
               />
             </div>
           </article>
@@ -79,11 +82,13 @@ export function HowItWorksSection() {
                 Request a specific worker directly.
               </p>
             </div>
-            <div className="flex justify-center pt-2">
-              <DeviceMockupPlaceholder
-                screenName="REQ / Direct booking — review"
-                caption="Direct booking screen slot"
-                className="h-60 w-54 rounded-b-none border-b-0 md:w-56.5"
+            <div className="flex justify-center pt-1">
+              <Image
+                src="/images/devices/direct-booking.png"
+                width={226}
+                height={456}
+                alt="Direct booking review screen in Savant app"
+                className="h-auto w-52 md:w-56.5"
               />
             </div>
           </article>

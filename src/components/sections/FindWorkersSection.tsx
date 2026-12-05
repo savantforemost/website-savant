@@ -1,8 +1,4 @@
 import Image from "next/image";
-import {
-  DeviceMockupPlaceholder,
-  PhotoPlaceholder,
-} from "@/components/ui/MediaPlaceholder";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TRUST_SIGNALS } from "@/data/landing";
 
@@ -20,9 +16,12 @@ export function FindWorkersSection() {
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           {/* Worker photography + floating illustrative badge */}
           <div className="relative min-h-105 overflow-hidden rounded-3xl bg-lavender md:h-130">
-            <PhotoPlaceholder
-              label="Worker photography (588 × 520)"
-              className="h-full min-h-105 w-full rounded-3xl border-0"
+            <Image
+              src="/images/photos/worker-musa.png"
+              width={588}
+              height={520}
+              alt="Musa A., generator repair professional"
+              className="h-full w-full object-cover"
             />
             <div className="absolute bottom-6 left-6 flex max-w-[calc(100%-3rem)] flex-col gap-1.5 rounded-[18px] bg-white p-4.5 shadow-sm sm:w-77.5">
               <p className="text-[19px] font-medium leading-7 text-ink">
@@ -55,10 +54,12 @@ export function FindWorkersSection() {
             </div>
 
             <div className="flex justify-center self-end md:pt-14">
-              <DeviceMockupPlaceholder
-                screenName="DISC / Profile — ID Checked"
-                caption="Worker profile screen slot"
-                className="h-88 w-56 rounded-b-none border-b-0 md:h-108 md:w-63"
+              <Image
+                src="/images/devices/profile-id-checked.png"
+                width={252}
+                height={508}
+                alt="Worker profile screen with ID Checked badge"
+                className="h-auto w-56 md:w-63"
               />
             </div>
           </div>

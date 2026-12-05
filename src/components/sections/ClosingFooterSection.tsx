@@ -1,6 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 import { GetAppButton } from "@/components/providers/GetAppModalProvider";
-import { DeviceMockupPlaceholder } from "@/components/ui/MediaPlaceholder";
 import { FOOTER_COLUMNS } from "@/data/landing";
 
 export function ClosingFooterSection() {
@@ -27,12 +27,13 @@ export function ClosingFooterSection() {
             </div>
           </div>
 
-          <div className="self-center md:-mb-28 md:self-end">
-            <DeviceMockupPlaceholder
-              screenName="Home — active client"
-              caption="Closing CTA device slot"
-              theme="dark"
-              className="h-92 w-60 md:h-112 md:w-72"
+          <div className="self-center md:-mb-60 md:self-end">
+            <Image
+              src="/images/devices/closing-home.png"
+              width={337}
+              height={591}
+              alt="Savant mobile app home screen"
+              className="h-auto w-64 drop-shadow-2xl md:w-84.25"
             />
           </div>
         </div>

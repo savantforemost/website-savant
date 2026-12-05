@@ -1,8 +1,5 @@
+import Image from "next/image";
 import { GetAppButton } from "@/components/providers/GetAppModalProvider";
-import {
-  DeviceMockupPlaceholder,
-  PhotoPlaceholder,
-} from "@/components/ui/MediaPlaceholder";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
 export function ForProfessionalsSection() {
@@ -24,22 +21,28 @@ export function ForProfessionalsSection() {
                 See requests and manage your offers without the back-and-forth.
               </p>
             </div>
-            <div className="flex justify-center pt-2">
-              <DeviceMockupPlaceholder
-                screenName="WORK-01 / Your work dashboard"
-                caption="Professional dashboard screen slot"
-                className="h-86 w-60 rounded-b-none border-b-0 md:h-96 md:w-65.5"
+            <div className="flex justify-center">
+              <Image
+                src="/images/devices/work-dashboard.png"
+                width={262}
+                height={528}
+                alt="Your work dashboard screen for professionals in Savant app"
+                className="h-auto w-58 translate-y-12 md:w-65.5 md:translate-y-24"
               />
             </div>
           </article>
 
           {/* Professional portrait + CTA card */}
           <article className="flex flex-col overflow-hidden rounded-3xl bg-ink-deep md:h-131.5">
-            <PhotoPlaceholder
-              label="Professional portrait photo (588 × 322)"
-              variant="dark"
-              className="h-64 w-full border-0 md:h-80.5"
-            />
+            <div className="h-64 w-full overflow-hidden md:h-80.5">
+              <Image
+                src="/images/photos/pro-portrait.png"
+                width={588}
+                height={322}
+                alt="Skilled professional at work"
+                className="h-full w-full object-cover"
+              />
+            </div>
             <div className="flex flex-1 flex-col items-start justify-center gap-3 px-7.5 py-7">
               <h3 className="heading-2 text-white">
                 Turn your skill into opportunity.

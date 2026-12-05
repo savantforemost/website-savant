@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { DeviceMockupPlaceholder } from "@/components/ui/MediaPlaceholder";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { PAYMENT_BENEFITS } from "@/data/landing";
 
@@ -40,10 +39,12 @@ export function PaymentProtectionSection() {
 
         {/* Payment product visual matching Figma 32:29726 */}
         <div className="relative flex min-h-115 items-end justify-center overflow-hidden rounded-3xl bg-linear-[127deg] from-lavender-pale to-lavender-mid px-6 pt-9 md:h-136.25">
-          <DeviceMockupPlaceholder
-            screenName="PAY-07 / Money held safe"
-            caption="Planned payment escrow screen slot"
-            className="h-104 w-62 rounded-b-none border-b-0 md:h-124 md:w-67.5"
+          <Image
+            src="/images/devices/money-held-safe.png"
+            width={270}
+            height={544}
+            alt="Planned payment protection screen in Savant app"
+            className="h-auto w-60 translate-y-6 md:w-67.5 md:translate-y-10"
           />
 
           <div className="absolute bottom-6 left-6 flex flex-col gap-2 rounded-[20px] bg-white p-4 shadow-md md:bottom-11 md:left-7.5">

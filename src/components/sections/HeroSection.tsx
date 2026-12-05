@@ -1,9 +1,5 @@
 import Image from "next/image";
 import { GetAppButton } from "@/components/providers/GetAppModalProvider";
-import {
-  DeviceMockupPlaceholder,
-  PhotoPlaceholder,
-} from "@/components/ui/MediaPlaceholder";
 
 export function HeroSection() {
   return (
@@ -48,16 +44,23 @@ export function HeroSection() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 flex w-full items-center justify-center gap-4 md:justify-end md:pr-4">
-            <PhotoPlaceholder
-              label="Hero worker photo (254 × 320)"
-              className="hidden h-72 w-56 rounded-3xl bg-white/80 backdrop-blur-xs sm:flex md:absolute md:top-2 md:left-0 md:h-80 md:w-63.5"
+          <div className="relative z-10 flex w-full items-center justify-center md:justify-end">
+            <Image
+              src="/images/photos/hero-worker.png"
+              width={254}
+              height={320}
+              priority
+              alt="Skilled worker portrait"
+              className="hidden h-auto w-56 rounded-3xl object-cover shadow-lg sm:block md:absolute md:top-0 md:left-0 md:w-63.5"
             />
 
-            <DeviceMockupPlaceholder
-              screenName="Home — active client"
-              caption="Device / HO / Home screen slot"
-              className="h-104 w-54 md:h-124 md:w-64"
+            <Image
+              src="/images/devices/hero-home.png"
+              width={371}
+              height={612}
+              priority
+              alt="Savant mobile app home screen"
+              className="relative z-10 h-auto w-72 drop-shadow-2xl md:-mb-18 md:w-92.75"
             />
           </div>
 

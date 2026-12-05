@@ -1,4 +1,4 @@
-import { PhotoPlaceholder } from "@/components/ui/MediaPlaceholder";
+import Image from "next/image";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { ILLUSTRATIVE_USE_CASES } from "@/data/landing";
 
@@ -18,9 +18,12 @@ export function StoriesSection() {
               key={story.id}
               className="flex flex-col gap-2.5 rounded-[20px] bg-white p-5"
             >
-              <PhotoPlaceholder
-                label={story.placeholderLabel}
-                className="h-35 w-full rounded-[14px]"
+              <Image
+                src={story.imagePath}
+                width={344}
+                height={140}
+                alt={story.imageAlt}
+                className="h-35 w-full rounded-[14px] object-cover"
               />
               <span className="pt-1 label-pill text-brand">
                 {story.audience}

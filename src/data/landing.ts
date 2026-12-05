@@ -37,7 +37,8 @@ export interface UseCaseStory {
   audience: string;
   title: string;
   description: string;
-  placeholderLabel: string;
+  imagePath: string;
+  imageAlt: string;
 }
 
 export interface FaqItem {
@@ -205,21 +206,24 @@ export const ILLUSTRATIVE_USE_CASES: UseCaseStory[] = [
     audience: "For households",
     title: "Get your generator fixed.",
     description: "Request help and compare offers before choosing a worker.",
-    placeholderLabel: "Illustrative photo · Household repair",
+    imagePath: "/images/photos/story-households.png",
+    imageAlt: "Household technician repairing a generator",
   },
   {
     id: "professionals",
     audience: "For skilled professionals",
     title: "Make your skills visible.",
     description: "Build a profile and receive requests that match your skills.",
-    placeholderLabel: "Illustrative portrait · Skilled professional",
+    imagePath: "/images/photos/story-professionals.png",
+    imageAlt: "Skilled professional smiling in workshop",
   },
   {
     id: "busy-customers",
     audience: "For busy customers",
     title: "Find help on your schedule.",
     description: "Choose a time and share the details of what needs doing.",
-    placeholderLabel: "Illustrative photo · Flexible scheduling",
+    imagePath: "/images/photos/story-customers.png",
+    imageAlt: "Customer scheduling a home service appointment",
   },
 ];
 
