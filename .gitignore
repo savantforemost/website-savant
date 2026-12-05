@@ -1,0 +1,19 @@
+# Product documents supplied for this workspace
+SAVANT PRD REVIEW  (1).pdf
+Savant_Design_and_Screen_Specification_v1.1_Updated.docx
+Savant_Product_Specification.docx
+Savant_Product_Update_Addendum_2026-11-26.docx
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Local environment and tooling
+.env*
+!.env.example
+.vercel/
+*.tsbuildinfo
+next-env.d.ts

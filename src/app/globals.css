@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette */
+  --color-brand: #5147e5;
+  --color-deep: #3c31bd;
+  --color-light: #8a6bf8;
+  --color-ink: #151521;
+  --color-secondary: #505064;
+  --color-white: #ffffff;
+  --color-surface: #f7f7fb;
+  --color-lavender: #f0eeff;
+  --color-ice: #eaf5ff;
+  --color-green: #147653;
+
+  /* Figma typography families */
+  --font-archivo: var(--archivo-font);
+  --font-geist: var(--geist-font);
+  --font-sans: var(--geist-font);
+
+  /* Figma type scale: family, size/line-height, weight, tracking */
+  --text-heading-1: 36px;
+  --text-heading-1--line-height: 40px;
+  --text-heading-1--font-weight: 500;
+  --text-heading-1--letter-spacing: -0.03em;
+
+  --text-heading-2: 30px;
+  --text-heading-2--line-height: 32px;
+  --text-heading-2--font-weight: 500;
+  --text-heading-2--letter-spacing: -0.03em;
+
+  --text-heading-3: 24px;
+  --text-heading-3--line-height: 28px;
+  --text-heading-3--font-weight: 400;
+  --text-heading-3--letter-spacing: -0.02em;
+
+  --text-heading-4: 20px;
+  --text-heading-4--line-height: 24px;
+  --text-heading-4--font-weight: 500;
+
+  --text-label-large: 18px;
+  --text-label-large--line-height: 20px;
+  --text-label-large--font-weight: 500;
+
+  --text-label-medium: 16px;
+  --text-label-medium--line-height: 20px;
+  --text-label-medium--font-weight: 500;
+
+  --text-label-small: 14px;
+  --text-label-small--line-height: 18px;
+  --text-label-small--font-weight: 500;
+
+  --text-label-xsmall: 12px;
+  --text-label-xsmall--line-height: 18px;
+  --text-label-xsmall--font-weight: 500;
+
+  --text-body-large: 18px;
+  --text-body-large--line-height: 28px;
+  --text-body-large--font-weight: 400;
+
+  --text-body-base: 16px;
+  --text-body-base--line-height: 24px;
+  --text-body-base--font-weight: 400;
+
+  --text-body-small: 14px;
+  --text-body-small--line-height: 20px;
+  --text-body-small--font-weight: 400;
+
+  --text-body-xsmall: 12px;
+  --text-body-xsmall--line-height: 18px;
+  --text-body-xsmall--font-weight: 400;
+
+  --text-geist-body: 16px;
+  --text-geist-body--line-height: 24px;
+  --text-geist-body--font-weight: 400;
+  --text-geist-body--letter-spacing: -0.005em;
+
+  --text-geist-amount: 36px;
+  --text-geist-amount--line-height: 40px;
+  --text-geist-amount--font-weight: 500;
+  --text-geist-amount--letter-spacing: -0.03em;
+
+  --text-geist-amount-small: 14px;
+  --text-geist-amount-small--line-height: 20px;
+  --text-geist-amount-small--font-weight: 600;
+
+  --text-geist-supporting: 14px;
+  --text-geist-supporting--line-height: 18px;
+  --text-geist-supporting--font-weight: 400;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--color-white);
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-white);
+    color: var(--color-ink);
+    font-family: var(--geist-font), sans-serif;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@utility heading-1 {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-heading-1);
+  font-weight: 500;
+  line-height: 40px;
+  letter-spacing: -0.03em;
+}
+
+@utility heading-2 {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-heading-2);
+  font-weight: 500;
+  line-height: 32px;
+  letter-spacing: -0.03em;
+}
+
+@utility heading-3 {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-heading-3);
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.02em;
+}
+
+@utility heading-4 {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-heading-4);
+  font-weight: 500;
+  line-height: 24px;
+}
+
+@utility label-large {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-label-large);
+  font-weight: 500;
+  line-height: 20px;
+}
+
+@utility label-medium {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-label-medium);
+  font-weight: 500;
+  line-height: 20px;
+}
+
+@utility label-small {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-label-small);
+  font-weight: 500;
+  line-height: 18px;
+}
+
+@utility label-xsmall {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-label-xsmall);
+  font-weight: 500;
+  line-height: 18px;
+}
+
+@utility body-large {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-body-large);
+  font-weight: 400;
+  line-height: 28px;
+}
+
+@utility body-base {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-body-base);
+  font-weight: 400;
+  line-height: 24px;
+}
+
+@utility body-small {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-body-small);
+  font-weight: 400;
+  line-height: 20px;
+}
+
+@utility body-xsmall {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-body-xsmall);
+  font-weight: 400;
+  line-height: 18px;
+}
+
+@utility geist-body {
+  font-family: var(--geist-font), sans-serif;
+  font-size: var(--text-geist-body);
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: -0.005em;
+}
+
+@utility geist-amount {
+  font-family: var(--geist-font), sans-serif;
+  font-size: var(--text-geist-amount);
+  font-weight: 500;
+  line-height: 40px;
+  letter-spacing: -0.03em;
+}
+
+@utility geist-amount-small {
+  font-family: var(--geist-font), sans-serif;
+  font-size: var(--text-geist-amount-small);
+  font-weight: 600;
+  line-height: 20px;
+}
+
+@utility geist-supporting {
+  font-family: var(--geist-font), sans-serif;
+  font-size: var(--text-geist-supporting);
+  font-weight: 400;
+  line-height: 18px;
+}
