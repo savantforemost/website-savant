@@ -1,11 +1,13 @@
 import Image from "next/image";
 import { ActionButton } from "@/components/ui/ActionButton";
+import { Reveal } from "@/components/ui/Reveal";
 
 export function TrustBannerSection() {
   return (
     <section id="safety" className="bg-white">
       <div className="mx-auto max-w-360 px-6 pb-11.5 md:px-30">
-        <div className="relative overflow-hidden rounded-[26px] bg-linear-[127deg] from-brand to-light px-7 py-9 md:px-11 md:py-10">
+        <Reveal>
+          <div className="relative overflow-hidden rounded-[26px] bg-linear-[127deg] from-brand to-light px-7 py-9 md:px-11 md:py-10">
           {/* Concentric decorative rings from Figma 32:29578–32:29582 */}
           <div
             className="pointer-events-none absolute top-1/2 -right-24 hidden -translate-y-1/2 md:block"
@@ -51,7 +53,8 @@ export function TrustBannerSection() {
               />
             </div>
           </div>
-        </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

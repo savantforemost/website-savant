@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { GetAppButton } from "@/components/providers/GetAppModalProvider";
 import { ChevronDownIcon } from "@/components/ui/Icons";
+import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { FAQ_ITEMS } from "@/data/landing";
 
@@ -16,20 +17,23 @@ export function FaqSection() {
   return (
     <section id="faq" className="bg-ink-deep">
       <div className="mx-auto grid max-w-360 grid-cols-1 gap-12 px-6 py-18 md:px-30 md:pt-25 md:pb-22.5 lg:grid-cols-[420fr_712fr] lg:gap-17">
-        <div className="flex flex-col items-start gap-4">
-          <SectionHeader
-            label="08 / QUESTIONS"
-            heading={"Frequently asked\nquestions."}
-            description="Need a little more help? Contact Savant support."
-            theme="dark"
-            headingVariant="lg"
-          />
-          <div className="pt-1">
-            <GetAppButton variant="light" />
+        <Reveal>
+          <div className="flex flex-col items-start gap-4">
+            <SectionHeader
+              label="08 / QUESTIONS"
+              heading={"Frequently asked\nquestions."}
+              description="Need a little more help? Contact Savant support."
+              theme="dark"
+              headingVariant="lg"
+            />
+            <div className="pt-1">
+              <GetAppButton variant="light" />
+            </div>
           </div>
-        </div>
+        </Reveal>
 
-        <div className="flex flex-col">
+        <Reveal delay={80}>
+          <div className="flex flex-col">
           {FAQ_ITEMS.map((item) => {
             const isOpen = openId === item.id;
             const panelId = `faq-panel-${item.id}`;
@@ -52,20 +56,27 @@ export function FaqSection() {
                     }`}
                   />
                 </button>
-                {isOpen ? (
-                  <div
-                    id={panelId}
-                    role="region"
-                    aria-labelledby={buttonId}
-                    className="pb-4.5 pr-8"
-                  >
-                    <p className="body-base text-muted-dark">{item.answer}</p>
+                <div
+                  id={panelId}
+                  role="region"
+                  aria-labelledby={buttonId}
+                  className={`grid transition-[grid-template-rows,opacity] duration-250 ease-out ${
+                    isOpen
+                      ? "grid-rows-[1fr] opacity-100"
+                      : "grid-rows-[0fr] opacity-0"
+                  }`}
+                >
+                  <div className="overflow-hidden">
+                    <p className="pb-4.5 pr-8 body-base text-muted-dark">
+                      {item.answer}
+                    </p>
                   </div>
-                ) : null}
+                </div>
               </div>
             );
           })}
-        </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

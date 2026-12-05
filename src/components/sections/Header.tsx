@@ -52,11 +52,11 @@ export function Header() {
       {/* Mobile Navigation Drawer matching Figma 32:30625 */}
       {mobileMenuOpen ? (
         <div
-          className="fixed inset-0 z-50 bg-ink-deep/40 lg:hidden"
+          className="animate-backdrop-in fixed inset-0 z-50 bg-ink-deep/40 lg:hidden"
           onClick={() => setMobileMenuOpen(false)}
         >
           <div
-            className="flex flex-col gap-5 bg-white px-6 pb-7 shadow-xl"
+            className="animate-drawer-down flex flex-col gap-5 bg-white px-6 pb-7 shadow-xl"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="flex h-18 items-center justify-between gap-3">
