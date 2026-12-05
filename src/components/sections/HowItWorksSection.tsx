@@ -1,0 +1,94 @@
+import Image from "next/image";
+import { DeviceMockupPlaceholder } from "@/components/ui/MediaPlaceholder";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { HOW_IT_WORKS_BENEFITS } from "@/data/landing";
+
+export function HowItWorksSection() {
+  return (
+    <section id="how-it-works" className="bg-white">
+      <div className="mx-auto flex max-w-360 flex-col gap-9 px-6 py-16 md:px-30 md:py-19">
+        <SectionHeader
+          label="01 / REQUEST HELP"
+          heading="Tell us what needs doing."
+          description="From a broken generator to an electrical fault, start with a simple request and find the right help near you."
+        />
+
+        {/* Feature / describe the job */}
+        <div className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-3xl bg-surface px-6 pt-8 md:px-13 md:pt-0 lg:h-107.5 lg:grid-cols-[440fr_550fr] lg:gap-14">
+          <div className="order-2 flex justify-center self-end pt-2 lg:order-1 lg:pt-6">
+            <DeviceMockupPlaceholder
+              screenName="REQ-01 / What needs doing?"
+              caption="Service request flow screen slot"
+              className="h-92 w-60 rounded-b-none border-b-0 md:h-100 md:w-64.5"
+            />
+          </div>
+
+          <div className="order-1 flex flex-col gap-4.5 lg:order-2 lg:py-8">
+            <h3 className="heading-card text-ink">
+              A request in a few simple steps.
+            </h3>
+            <p className="body-large text-secondary">
+              Choose a service, describe the problem and select a time and
+              location that works for you.
+            </p>
+            <div className="grid grid-cols-1 gap-5 pt-1 sm:grid-cols-2 sm:gap-7">
+              {HOW_IT_WORKS_BENEFITS.map((benefit) => (
+                <div key={benefit.id} className="flex flex-col gap-1.5">
+                  <div className="flex items-center gap-2">
+                    <Image
+                      src="/svg/icons/check.svg"
+                      width={20}
+                      height={20}
+                      alt=""
+                    />
+                    <span className="body-base font-medium text-ink">
+                      {benefit.title}
+                    </span>
+                  </div>
+                  <p className="body-small text-secondary">
+                    {benefit.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Compare offers & Direct booking */}
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+          <article className="flex flex-col justify-between gap-3 overflow-hidden rounded-3xl bg-surface px-7.5 pt-6.5 md:h-92.5">
+            <div className="flex flex-col gap-2">
+              <h3 className="heading-3 text-ink">Compare before you choose.</h3>
+              <p className="body-base text-secondary">
+                See the price and worker details side by side.
+              </p>
+            </div>
+            <div className="flex justify-center pt-2">
+              <DeviceMockupPlaceholder
+                screenName="OFF / Compare offers"
+                caption="Side-by-side offers slot"
+                className="h-60 w-54 rounded-b-none border-b-0 md:w-56.5"
+              />
+            </div>
+          </article>
+
+          <article className="flex flex-col justify-between gap-3 overflow-hidden rounded-3xl bg-surface px-7.5 pt-6.5 md:h-92.5">
+            <div className="flex flex-col gap-2">
+              <h3 className="heading-3 text-ink">Already know who you want?</h3>
+              <p className="body-base text-secondary">
+                Request a specific worker directly.
+              </p>
+            </div>
+            <div className="flex justify-center pt-2">
+              <DeviceMockupPlaceholder
+                screenName="REQ / Direct booking — review"
+                caption="Direct booking screen slot"
+                className="h-60 w-54 rounded-b-none border-b-0 md:w-56.5"
+              />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  );
+}
