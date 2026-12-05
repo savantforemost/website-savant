@@ -1,92 +1,113 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand palette */
+  /* Figma 05 — Landing Page active palette */
   --color-brand: #5147e5;
-  --color-deep: #3c31bd;
-  --color-light: #8a6bf8;
-  --color-ink: #151521;
-  --color-secondary: #505064;
+  --color-deep: #4135a7;
+  --color-light: #7761ee;
+  --color-brand-tint: #9d8dfa;
+  --color-ink: #171717;
+  --color-ink-deep: #171721;
+  --color-secondary: #65656d;
+  --color-muted-dark: #c9c8d0;
   --color-white: #ffffff;
-  --color-surface: #f7f7fb;
+  --color-surface: #f6f6f7;
+  --color-border: #d9d9df;
+  --color-border-subtle: #e8e8eb;
+  --color-border-dark: #373742;
+  --color-border-pill-dark: #666675;
   --color-lavender: #f0eeff;
-  --color-ice: #eaf5ff;
-  --color-green: #147653;
+  --color-lavender-soft: #eae6ff;
+  --color-lavender-mid: #d2caff;
+  --color-lavender-pale: #edeaff;
+  --color-tint-lavender: #efedff;
+  --color-tint-carpentry: #f1eeff;
+  --color-tint-blue: #e8f5fb;
+  --color-tint-sky: #edf6fb;
+  --color-tint-amber: #fff3dd;
+  --color-tint-warm: #fff2d5;
+  --color-tint-mint: #e5f5ee;
+  --color-tint-peach: #fff0e6;
+  --color-tint-neutral: #f1f1f3;
 
-  /* Figma typography families */
+  /* Typography families */
   --font-archivo: var(--archivo-font);
   --font-geist: var(--geist-font);
-  --font-sans: var(--geist-font);
+  --font-sans: var(--archivo-font), sans-serif;
 
-  /* Figma type scale: family, size/line-height, weight, tracking */
+  /* Figma Landing Page typography scale */
+  --text-display-hero: 64px;
+  --text-display-hero--line-height: 70px;
+  --text-display-hero--font-weight: 500;
+  --text-display-hero--letter-spacing: -0.03em;
+
+  --text-display-banner: 48px;
+  --text-display-banner--line-height: 53px;
+  --text-display-banner--font-weight: 500;
+  --text-display-banner--letter-spacing: -0.03em;
+
+  --text-heading-lg: 44px;
+  --text-heading-lg--line-height: 48px;
+  --text-heading-lg--font-weight: 500;
+  --text-heading-lg--letter-spacing: -0.03em;
+
+  --text-heading-section: 42px;
+  --text-heading-section--line-height: 46px;
+  --text-heading-section--font-weight: 500;
+  --text-heading-section--letter-spacing: -0.025em;
+
+  --text-heading-card: 34px;
+  --text-heading-card--line-height: 37px;
+  --text-heading-card--font-weight: 500;
+  --text-heading-card--letter-spacing: -0.02em;
+
   --text-heading-1: 36px;
   --text-heading-1--line-height: 40px;
   --text-heading-1--font-weight: 500;
   --text-heading-1--letter-spacing: -0.03em;
 
   --text-heading-2: 30px;
-  --text-heading-2--line-height: 32px;
+  --text-heading-2--line-height: 44px;
   --text-heading-2--font-weight: 500;
-  --text-heading-2--letter-spacing: -0.03em;
+  --text-heading-2--letter-spacing: -0.02em;
 
-  --text-heading-3: 24px;
-  --text-heading-3--line-height: 28px;
-  --text-heading-3--font-weight: 400;
+  --text-heading-3: 25px;
+  --text-heading-3--line-height: 37px;
+  --text-heading-3--font-weight: 500;
   --text-heading-3--letter-spacing: -0.02em;
 
-  --text-heading-4: 20px;
-  --text-heading-4--line-height: 24px;
+  --text-heading-4: 24px;
+  --text-heading-4--line-height: 36px;
   --text-heading-4--font-weight: 500;
+  --text-heading-4--letter-spacing: -0.015em;
 
-  --text-label-large: 18px;
-  --text-label-large--line-height: 20px;
-  --text-label-large--font-weight: 500;
-
-  --text-label-medium: 16px;
-  --text-label-medium--line-height: 20px;
-  --text-label-medium--font-weight: 500;
-
-  --text-label-small: 14px;
-  --text-label-small--line-height: 18px;
-  --text-label-small--font-weight: 500;
-
-  --text-label-xsmall: 12px;
-  --text-label-xsmall--line-height: 18px;
-  --text-label-xsmall--font-weight: 500;
+  --text-body-lead: 20px;
+  --text-body-lead--line-height: 30px;
+  --text-body-lead--font-weight: 400;
 
   --text-body-large: 18px;
-  --text-body-large--line-height: 28px;
+  --text-body-large--line-height: 27px;
   --text-body-large--font-weight: 400;
+
+  --text-body-medium: 17px;
+  --text-body-medium--line-height: 25px;
+  --text-body-medium--font-weight: 400;
 
   --text-body-base: 16px;
   --text-body-base--line-height: 24px;
   --text-body-base--font-weight: 400;
 
-  --text-body-small: 14px;
-  --text-body-small--line-height: 20px;
+  --text-body-small: 15px;
+  --text-body-small--line-height: 22px;
   --text-body-small--font-weight: 400;
 
-  --text-body-xsmall: 12px;
-  --text-body-xsmall--line-height: 18px;
+  --text-body-xsmall: 14px;
+  --text-body-xsmall--line-height: 21px;
   --text-body-xsmall--font-weight: 400;
 
-  --text-geist-body: 16px;
-  --text-geist-body--line-height: 24px;
-  --text-geist-body--font-weight: 400;
-  --text-geist-body--letter-spacing: -0.005em;
-
-  --text-geist-amount: 36px;
-  --text-geist-amount--line-height: 40px;
-  --text-geist-amount--font-weight: 500;
-  --text-geist-amount--letter-spacing: -0.03em;
-
-  --text-geist-amount-small: 14px;
-  --text-geist-amount-small--line-height: 20px;
-  --text-geist-amount-small--font-weight: 600;
-
-  --text-geist-supporting: 14px;
-  --text-geist-supporting--line-height: 18px;
-  --text-geist-supporting--font-weight: 400;
+  --text-label-pill: 12px;
+  --text-label-pill--line-height: 18px;
+  --text-label-pill--font-weight: 500;
 }
 
 @layer base {
@@ -103,12 +124,78 @@
     margin: 0;
     background: var(--color-white);
     color: var(--color-ink);
-    font-family: var(--geist-font), sans-serif;
+    font-family: var(--archivo-font), sans-serif;
+    -webkit-font-smoothing: antialiased;
   }
 
   a {
     color: inherit;
     text-decoration: none;
+  }
+}
+
+@utility display-hero {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: -0.03em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-display-hero);
+    line-height: var(--text-display-hero--line-height);
+  }
+}
+
+@utility display-banner {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: -0.03em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-display-banner);
+    line-height: var(--text-display-banner--line-height);
+  }
+}
+
+@utility heading-lg {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: -0.03em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-heading-lg);
+    line-height: var(--text-heading-lg--line-height);
+  }
+}
+
+@utility heading-section {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 34px;
+  letter-spacing: -0.025em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-heading-section);
+    line-height: var(--text-heading-section--line-height);
+  }
+}
+
+@utility heading-card {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: -0.02em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-heading-card);
+    line-height: var(--text-heading-card--line-height);
   }
 }
 
@@ -122,60 +209,65 @@
 
 @utility heading-2 {
   font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-heading-2);
+  font-size: 26px;
   font-weight: 500;
-  line-height: 32px;
-  letter-spacing: -0.03em;
+  line-height: 34px;
+  letter-spacing: -0.02em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-heading-2);
+    line-height: var(--text-heading-2--line-height);
+  }
 }
 
 @utility heading-3 {
   font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-heading-3);
-  font-weight: 400;
-  line-height: 28px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 30px;
   letter-spacing: -0.02em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-heading-3);
+    line-height: var(--text-heading-3--line-height);
+  }
 }
 
 @utility heading-4 {
   font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-heading-4);
+  font-size: 20px;
   font-weight: 500;
-  line-height: 24px;
+  line-height: 28px;
+  letter-spacing: -0.015em;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-heading-4);
+    line-height: var(--text-heading-4--line-height);
+  }
 }
 
-@utility label-large {
+@utility body-lead {
   font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-label-large);
-  font-weight: 500;
-  line-height: 20px;
-}
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 25px;
 
-@utility label-medium {
-  font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-label-medium);
-  font-weight: 500;
-  line-height: 20px;
-}
-
-@utility label-small {
-  font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-label-small);
-  font-weight: 500;
-  line-height: 18px;
-}
-
-@utility label-xsmall {
-  font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-label-xsmall);
-  font-weight: 500;
-  line-height: 18px;
+  @media (width >= 48rem) {
+    font-size: var(--text-body-lead);
+    line-height: var(--text-body-lead--line-height);
+  }
 }
 
 @utility body-large {
   font-family: var(--archivo-font), sans-serif;
-  font-size: var(--text-body-large);
+  font-size: 16px;
   font-weight: 400;
-  line-height: 28px;
+  line-height: 24px;
+
+  @media (width >= 48rem) {
+    font-size: var(--text-body-large);
+    line-height: var(--text-body-large--line-height);
+  }
 }
 
 @utility body-base {
@@ -189,42 +281,20 @@
   font-family: var(--archivo-font), sans-serif;
   font-size: var(--text-body-small);
   font-weight: 400;
-  line-height: 20px;
+  line-height: 22px;
 }
 
 @utility body-xsmall {
   font-family: var(--archivo-font), sans-serif;
   font-size: var(--text-body-xsmall);
   font-weight: 400;
-  line-height: 18px;
+  line-height: 21px;
 }
 
-@utility geist-body {
-  font-family: var(--geist-font), sans-serif;
-  font-size: var(--text-geist-body);
-  font-weight: 400;
-  line-height: 24px;
-  letter-spacing: -0.005em;
-}
-
-@utility geist-amount {
-  font-family: var(--geist-font), sans-serif;
-  font-size: var(--text-geist-amount);
+@utility label-pill {
+  font-family: var(--archivo-font), sans-serif;
+  font-size: var(--text-label-pill);
   font-weight: 500;
-  line-height: 40px;
-  letter-spacing: -0.03em;
-}
-
-@utility geist-amount-small {
-  font-family: var(--geist-font), sans-serif;
-  font-size: var(--text-geist-amount-small);
-  font-weight: 600;
-  line-height: 20px;
-}
-
-@utility geist-supporting {
-  font-family: var(--geist-font), sans-serif;
-  font-size: var(--text-geist-supporting);
-  font-weight: 400;
   line-height: 18px;
+  letter-spacing: 0.04em;
 }
