@@ -20,7 +20,7 @@ export function FaqSection() {
         <Reveal>
           <div className="flex flex-col items-start gap-4">
             <SectionHeader
-              label="08 / QUESTIONS"
+              label="QUESTIONS"
               heading={"Frequently asked\nquestions."}
               description="Need a little more help? Contact Savant support."
               theme="dark"

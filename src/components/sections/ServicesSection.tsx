@@ -10,7 +10,7 @@ export function ServicesSection() {
       <div className="mx-auto flex max-w-360 flex-col items-center gap-8 px-6 py-16 md:px-30 md:py-19">
         <Reveal>
           <SectionHeader
-            label="04 / EVERYDAY SERVICES"
+            label="EVERYDAY SERVICES"
             heading="From small fixes to bigger jobs."
             description="Find the right kind of professional for the task at hand."
             align="center"

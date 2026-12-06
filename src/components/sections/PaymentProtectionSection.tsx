@@ -10,7 +10,7 @@ export function PaymentProtectionSection() {
         <Reveal>
           <div className="flex flex-col gap-5">
             <SectionHeader
-              label="03 / SAFER PAYMENTS · PLANNED"
+              label="SAFER PAYMENTS · PLANNED"
               heading="Your money, held safe."
               description="A planned payment experience that keeps money protected while the work is being done."
               headingVariant="lg"

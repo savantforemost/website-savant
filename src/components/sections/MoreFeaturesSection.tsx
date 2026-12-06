@@ -9,7 +9,7 @@ export function MoreFeaturesSection() {
       <div className="mx-auto flex max-w-360 flex-col gap-8 px-6 py-16 md:px-30 md:py-19">
         <Reveal>
           <SectionHeader
-            label="06 / MORE FEATURES"
+            label="MORE FEATURES"
             heading="Help that works around you."
             description="From conversations to support, the Savant experience is designed to be straightforward."
             align="center"

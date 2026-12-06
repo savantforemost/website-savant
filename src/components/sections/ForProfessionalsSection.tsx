@@ -9,7 +9,7 @@ export function ForProfessionalsSection() {
       <div className="mx-auto flex max-w-360 flex-col gap-9 px-6 py-16 md:px-30 md:py-19">
         <Reveal>
           <SectionHeader
-            label="05 / EARN WITH SAVANT"
+            label="EARN WITH SAVANT"
             heading="Good work deserves to be found."
             description="Bring your skills to people who need them. Build a profile, receive service requests and manage your work in one place."
           />

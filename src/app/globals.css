@@ -132,6 +132,15 @@
     color: inherit;
     text-decoration: none;
   }
+
+  section[id],
+  footer[id] {
+    scroll-margin-top: 72px;
+
+    @media (width >= 48rem) {
+      scroll-margin-top: 92px;
+    }
+  }
 }
 
 @utility display-hero {

@@ -9,7 +9,7 @@ export function FindWorkersSection() {
       <div className="mx-auto flex max-w-360 flex-col gap-9 px-6 py-16 md:px-30 md:py-19">
         <Reveal>
           <SectionHeader
-            label="02 / DISCOVER WORKERS"
+            label="DISCOVER WORKERS"
             heading="Meet the person behind the work."
             description="See worker profiles, identity-check status, service details and work history before you make a decision."
           />

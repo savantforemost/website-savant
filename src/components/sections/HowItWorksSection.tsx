@@ -9,7 +9,7 @@ export function HowItWorksSection() {
       <div className="mx-auto flex max-w-360 flex-col gap-9 px-6 py-16 md:px-30 md:py-19">
         <Reveal>
           <SectionHeader
-            label="01 / REQUEST HELP"
+            label="REQUEST HELP"
             heading="Tell us what needs doing."
             description="From a broken generator to an electrical fault, start with a simple request and find the right help near you."
           />

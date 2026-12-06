@@ -9,7 +9,7 @@ export function StoriesSection() {
       <div className="mx-auto flex max-w-360 flex-col gap-8.5 px-6 py-16 md:px-30 md:py-20">
         <Reveal>
           <SectionHeader
-            label="07 / BUILT FOR REAL LIFE"
+            label="BUILT FOR REAL LIFE"
             heading="Everyday problems. Real people."
             description="Savant is designed for the people who need reliable home services and the professionals who provide them."
           />
