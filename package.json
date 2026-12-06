@@ -8,7 +8,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "analyze": "ANALYZE=true next build",
+    "lhci": "lhci autorun",
+    "perf:load": "node scripts/load-test.mjs"
   },
   "dependencies": {
     "next": "latest",
@@ -16,10 +19,13 @@
     "react-dom": "latest"
   },
   "devDependencies": {
+    "@lhci/cli": "^0.16.1",
+    "@next/bundle-analyzer": "^16.5.0",
     "@tailwindcss/turbopack": "latest",
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
+    "autocannon": "^9.0.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "latest",
     "tailwindcss": "latest",
